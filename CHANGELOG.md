@@ -1,4 +1,4 @@
-## 0.1.0
+## 0.3.1
 
 - First public release of the Synqt Flutter API client, published on pub.dev as `synqt_core`. Import it with `package:synqt_core/synqt_core.dart`.
 - Creates payins (API version 2) and reads their status, lists the payment options and banks Synqt offers, and sets the external reference.
