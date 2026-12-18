@@ -16,6 +16,6 @@ permissions:
 
 jobs:
   test:
-    uses: synqt-pay/synqt-workflows/.github/workflows/flutter.yml@shared-workflows
+    uses: synqt-pay/synqt-workflows/.github/workflows/flutter.yml@main
     with:
       dir: flutter-core
