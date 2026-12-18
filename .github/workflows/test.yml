@@ -1,0 +1,21 @@
+name: Tests
+
+# Runs on every branch push, so a new branch is tested straight away. Docs-only pushes are skipped. The steps live in
+# synqt-pay/synqt-workflows. Public repo, so the runner minutes are free.
+on:
+  push:
+    branches: ['**']
+    paths-ignore: ['**.md', 'docs/**']
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    uses: synqt-pay/synqt-workflows/.github/workflows/flutter.yml@main
+    with:
+      dir: flutter-core
