@@ -1,6 +1,6 @@
 name: synqt_core
 description: "SYNQT API client for payins in Dart and Flutter: models, client and errors, without the payment sheet."
-version: 0.1.0
+version: 0.3.1
 homepage: https://github.com/synqt-pay/synqt-flutter-core
 repository: https://github.com/synqt-pay/synqt-flutter-core
 issue_tracker: https://github.com/synqt-pay/synqt-flutter-core/issues

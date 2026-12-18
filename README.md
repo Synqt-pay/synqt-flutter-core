@@ -43,7 +43,7 @@ There are three stacks: Core alone, Core with UI, and Core with UI and Card. Eve
 dart pub add synqt_core
 ```
 
-or add `synqt_core: ^0.1.0` to your `pubspec.yaml` and run `dart pub get`. The package needs Synqt's API to be reachable from the app or the server making the calls.
+or add `synqt_core: ^0.3.1` to your `pubspec.yaml` and run `dart pub get`. The package needs Synqt's API to be reachable from the app or the server making the calls.
 
 ## Use it
 
